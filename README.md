@@ -1,5 +1,8 @@
 # Same Jet, Six Prompts
 
+**▶ Playable demo (live): https://abel30567.github.io/same-jet-six-prompts/** — steer with WASD/arrows, toggle graphics stages with keys 0–6.
+
+
 **"Make it look better" gives an AI coding assistant nothing to work
 with. Naming the technique does.**
 
